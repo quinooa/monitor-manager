@@ -1,11 +1,19 @@
-# Bildschirmmanager
+<p align="center">
+  <img src="docs/images/logo.png" width="104" alt="">
+</p>
 
-[English](README.md)
+<h1 align="center">Bildschirmmanager</h1>
 
-Mit dieser GTK-3-Anwendung lassen sich unter GNOME mit Wayland Anzeigen
-anordnen, Spiegelgruppen erstellen, verfügbare Modi prüfen und Anordnungen
-als lokale Profile speichern. Die Anwendung nutzt die Monitorschnittstelle
-von Mutter über den Sitzungsbus.
+<p align="center"><a href="README.md">English</a></p>
+
+Unter GNOME mit Wayland kannst du Anzeigen anordnen, das Bild auf mehrere Monitore spiegeln und Anordnungen als lokale Profile speichern. Der Bildschirmmanager verwendet GTK 3 und kommuniziert über den Sitzungsbus mit Mutter.
+
+<p align="center">
+  <a href="docs/images/layout-de.png"><img src="docs/images/layout-de.png" width="48%" alt="Zwei getrennte Anzeigen mit 1920 × 1200 und 1600 × 900 nebeneinander"></a>
+  <a href="docs/images/mirror-de.png"><img src="docs/images/mirror-de.png" width="48%" alt="Zwei Monitore spiegeln eine Anzeige mit 1600 × 900 und unterschiedlichen Bildwiederholfrequenzen"></a>
+</p>
+
+*Demo mit zwei Monitoren. Links erweitern sie den Desktop. Rechts zeigen sie dasselbe Bild mit 75 Hz und 59,94 Hz.*
 
 ## Schnellstart
 

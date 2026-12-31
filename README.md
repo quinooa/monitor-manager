@@ -1,11 +1,19 @@
-# Monitor Manager
+<p align="center">
+  <img src="docs/images/logo.png" width="104" alt="">
+</p>
 
-[Deutsch](README.de.md)
+<h1 align="center">Monitor Manager</h1>
 
-A GTK 3 display configuration tool for GNOME on Wayland. Arrange displays,
-create mirror groups, inspect the modes GNOME reports and save layouts as
-local profiles. The application uses Mutter’s display configuration interface
-on the session bus.
+<p align="center"><a href="README.de.md">Deutsch</a></p>
+
+Arrange displays on GNOME Wayland, mirror a screen across multiple monitors and save layouts as local profiles. Monitor Manager uses GTK 3 and talks to Mutter over the session bus.
+
+<p align="center">
+  <a href="docs/images/layout-en.png"><img src="docs/images/layout-en.png" width="48%" alt="Two separate displays arranged side by side, at 1920 × 1200 and 1600 × 900"></a>
+  <a href="docs/images/mirror-en.png"><img src="docs/images/mirror-en.png" width="48%" alt="Two monitors mirroring one display at 1600 × 900 with separate refresh rates"></a>
+</p>
+
+*Demo with two monitors. On the left they extend the desktop. On the right they show the same image at 75 Hz and 59.94 Hz.*
 
 ## Quick start
 

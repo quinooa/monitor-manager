@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+build/
+dist/
+*.zip
+*.log
+.env
+profiles/
+*.json
+
+# JetBrains IDE settings and local installers
+.idea/
+*.iml
+*.pyz

@@ -2,8 +2,8 @@
 from unittest import TestCase
 from xml.etree import ElementTree
 
-from bildschirmmanager import demo
-from monitore import Layout, Problem
+from monitor_manager import demo
+from monitors import Layout, Problem
 from preview import Preview, drop_layout
 
 

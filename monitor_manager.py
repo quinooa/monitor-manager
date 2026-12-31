@@ -5,7 +5,7 @@ import locale
 import sys
 from i18n import tr
 from gi.repository import GLib
-from monitore import Layout, Mutter, pixels
+from monitors import Layout, Mutter, pixels
 
 
 def demo():
@@ -57,8 +57,8 @@ def main():
     parser.add_argument("--demo",action="store_true")
     args = parser.parse_args()
     if args.command=="gui":
-        import oberflaeche
-        oberflaeche.start(demo if args.demo else None)
+        import interface
+        interface.start(demo if args.demo else None)
         return
     state = demo() if args.demo else Mutter().read()
     print((tr("DEMO · Sample data\n") if args.demo else "")+state.summary())

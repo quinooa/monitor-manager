@@ -31,7 +31,7 @@ class LanguageTests(unittest.TestCase):
 
     def test_translations(self):
         keys = set()
-        for filename in ["bildschirmmanager.py", "monitore.py", "oberflaeche.py"]:
+        for filename in ["monitor_manager.py", "monitors.py", "interface.py"]:
             tree = ast.parse((HERE / filename).read_text(encoding="utf-8"))
             for node in ast.walk(tree):
                 if isinstance(node, ast.Call) and getattr(node.func, "id", None) == "tr":
@@ -44,7 +44,7 @@ class LanguageTests(unittest.TestCase):
             self.assertEqual(fields(key), fields(GERMAN[key]), key)
 
     def test_language_environment(self):
-        app = "bildschirmmanager.py"
+        app = "monitor_manager.py"
         de = run_app(app, "--demo", "modi", LANG="de_DE.UTF-8")
         en = run_app(app, "--demo", "modes", LANG="en_US.UTF-8")
         self.assertIn("Hauptanzeige", de)
@@ -57,7 +57,7 @@ class LanguageTests(unittest.TestCase):
         self.assertEqual(en, run_app(app, "--demo", "modes", LANG="fr_FR.UTF-8"))
 
     def test_profile_language_independent(self):
-        code = ("from bildschirmmanager import demo; import json; "
+        code = ("from monitor_manager import demo; import json; "
                 "d=demo(); d.assign('SIM-B', d.group('SIM-A')); print(json.dumps(d.export()))")
         self.assertEqual(json.loads(run_app("-c", code, LANGUAGE="en")),
                          json.loads(run_app("-c", code, LANGUAGE="de")))

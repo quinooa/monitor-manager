@@ -5,8 +5,8 @@ import tempfile
 import unittest
 from unittest.mock import Mock
 
-from bildschirmmanager import demo
-from monitore import GLib, Layout, Mode, Mutter, Problem, save_profile
+from monitor_manager import demo
+from monitors import GLib, Layout, Mode, Mutter, Problem, save_profile
 
 
 class LayoutTests(unittest.TestCase):

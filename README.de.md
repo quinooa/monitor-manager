@@ -26,7 +26,7 @@ sudo apt install python3 python3-gi gir1.2-gtk-3.0 librsvg2-common
 Zum Ausprobieren mit zwei simulierten Monitoren im Projektordner starten.
 
 ```sh
-/usr/bin/python3 bildschirmmanager.py --demo
+/usr/bin/python3 monitor_manager.py --demo
 ```
 
 Die Demo lässt die Monitoreinstellungen und lokalen Profile unverändert.
@@ -34,7 +34,7 @@ Für die Verwaltung angeschlossener Geräte die Anwendung in der grafischen
 GNOME-Sitzung öffnen.
 
 ```sh
-/usr/bin/python3 bildschirmmanager.py
+/usr/bin/python3 monitor_manager.py
 ```
 
 Für die Installation im App-Menü oder eine Aktualisierung genügt
@@ -114,9 +114,9 @@ sie unter `~/.config/bildschirmmanager/`. Die Anwendung berücksichtigt
 ## Terminal
 
 ```sh
-/usr/bin/python3 bildschirmmanager.py status
-/usr/bin/python3 bildschirmmanager.py modi
-/usr/bin/python3 bildschirmmanager.py --help
+/usr/bin/python3 monitor_manager.py status
+/usr/bin/python3 monitor_manager.py modi
+/usr/bin/python3 monitor_manager.py --help
 ```
 
 Die Befehle für Status und Modi ändern keine Einstellungen und unterstützen

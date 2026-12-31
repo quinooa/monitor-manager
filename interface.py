@@ -5,7 +5,7 @@ gi.require_version("Gtk","3.0")
 from i18n import tr
 from preview import Preview, drop_layout
 from gi.repository import Gtk, Gdk, GLib, Gio, GdkPixbuf, Pango
-from monitore import Mutter, ROTATIONS, number, pixels, profile_dir, save_profile, require
+from monitors import Mutter, ROTATIONS, number, pixels, profile_dir, save_profile, require
 
 CSS = b"""
 .manager-title { font-size: 15pt; font-weight: bold; }

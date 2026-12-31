@@ -2,7 +2,7 @@
 from dataclasses import dataclass
 from xml.sax.saxutils import escape
 
-from monitore import pixels
+from monitors import pixels
 
 
 @dataclass(frozen=True)

@@ -26,14 +26,14 @@ sudo apt install python3 python3-gi gir1.2-gtk-3.0 librsvg2-common
 From the project directory, try the interface with two simulated monitors.
 
 ```sh
-/usr/bin/python3 bildschirmmanager.py --demo
+/usr/bin/python3 monitor_manager.py --demo
 ```
 
 Demo mode leaves the desktop configuration and local profiles untouched.
 To edit real displays, run the application in a graphical GNOME session.
 
 ```sh
-/usr/bin/python3 bildschirmmanager.py
+/usr/bin/python3 monitor_manager.py
 ```
 
 For an application menu entry, run `bash install.sh` as your regular user.
@@ -105,9 +105,9 @@ directory is `~/.config/bildschirmmanager/`. The application respects
 ## Command line
 
 ```sh
-/usr/bin/python3 bildschirmmanager.py status
-/usr/bin/python3 bildschirmmanager.py modes
-/usr/bin/python3 bildschirmmanager.py --help
+/usr/bin/python3 monitor_manager.py status
+/usr/bin/python3 monitor_manager.py modes
+/usr/bin/python3 monitor_manager.py --help
 ```
 
 The status and mode commands are read-only and accept `--demo`.
